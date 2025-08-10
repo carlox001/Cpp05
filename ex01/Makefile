@@ -1,19 +1,20 @@
-NAME = megaphone
+NAME = Form
 
-SRC = megaphone.cpp
+SRC = main.cpp Bureaucrat.cpp Form.cpp
 
 CC = c++
+
 CFLAGS = -Wall -Werror -Wextra -std=c++98
 
-all: $(NAME)
+all: ${NAME}
 
-$(NAME):
+${NAME}:
 	${CC} ${CFLAGS} ${SRC} -o ${NAME}
-	
+
 clean:
 	rm -rf
 
 fclean: clean
-	rm -f $(NAME)
+	rm -f ${NAME}
 
 re: fclean all
